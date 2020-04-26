@@ -1,2 +1,2 @@
-![Modelo de dominio](C:\Users\giuli\Downloads\Modelo-de-dominio)
+![Diagrama de entidad](C:\Users\giuli\Downloads\Modelo-de-dominio.png)
 
