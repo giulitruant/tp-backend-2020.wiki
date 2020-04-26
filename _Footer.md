@@ -1,0 +1,1 @@
+![DER](https://github.com/giulitruant/tp-backend-2020/blob/master/Diagrama-Entidades.jpg)
